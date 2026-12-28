@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognifyz Internship Tasks</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bulma CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Menu -->
+    <nav class="navbar">
+        <div class="nav-logo">My Project</div>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tasks">Tasks</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <h1>Welcome to My Website</h1>
+
+        <p>
+            This website demonstrates my HTML, CSS,
+            JavaScript and Front-end development skills.
+        </p>
+
+        <img
+          src="https://picsum.photos/600/300"
+          alt="Sample webpage image"
+          class="main-image">
+    </section>
+
+    <!-- JavaScript Button -->
+    <section id="tasks" class="task-section">
+        <h2>JavaScript Color Button</h2>
+
+        <button id="colorButton" class="demo-button">
+            Click Me to Change Color
+        </button>
+    </section>
+
+    <!-- Basic Form -->
+    <section class="task-section">
+        <h2>Contact Form</h2>
+
+        <form id="contactForm">
+            <input
+                type="text"
+                id="userName"
+                placeholder="Enter your name"
+                required>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Calculator -->
+    <section class="task-section">
+        <h2>Simple Calculator</h2>
+
+        <input type="number" id="num1" placeholder="First Number">
+        <input type="number" id="num2" placeholder="Second Number">
+
+        <button id="addButton">Add Numbers</button>
+
+        <h3 id="result">Result: </h3>
+    </section>
+
+    <!-- Bulma Responsive Card -->
+    <section class="task-section">
+        <h2>Responsive Card (Bulma)</h2>
+
+        <div class="card custom-card">
+            <div class="card-image">
+                <figure class="image is-4by3">
+                    <img
+                      src="https://picsum.photos/500/350"
+                      alt="Technology">
+                </figure>
+            </div>
+
+            <div class="card-content">
+                <p class="title is-4">Web Development</p>
+                <p>
+                    Learn HTML, CSS and JavaScript
+                    to create attractive websites.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap Responsive Grid -->
+    <section class="task-section">
+        <h2>Bootstrap Responsive Grid</h2>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 grid-box">HTML</div>
+                <div class="col-md-4 grid-box">CSS</div>
+                <div class="col-md-4 grid-box">JavaScript</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="task-section">
+        <h2>Contact Us</h2>
+        <p>Thank you for visiting my website!</p>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+<!-- LEVEL 3 TASK 1: IMAGE GALLERY -->
+
+<section class="task-section" id="gallery">
+    <h2>My Image Gallery</h2>
+    <p>Click on any image to enlarge it.</p>
+
+    <div class="gallery">
+        <img src="https://picsum.photos/id/1015/500/350"
+             alt="Mountain view" class="gallery-img">
+
+        <img src="https://picsum.photos/id/1016/500/350"
+             alt="Nature view" class="gallery-img">
+
+        <img src="https://picsum.photos/id/1018/500/350"
+             alt="Forest view" class="gallery-img">
+
+        <img src="https://picsum.photos/id/1020/500/350"
+             alt="Wildlife view" class="gallery-img">
+
+        <img src="https://picsum.photos/id/1039/500/350"
+             alt="Landscape" class="gallery-img">
+
+        <img src="https://picsum.photos/id/1043/500/350"
+             alt="Scenery" class="gallery-img">
+    </div>
+</section>
+
+
+<!-- IMAGE SLIDESHOW -->
+
+<section class="task-section">
+    <h2>Automatic Image Slideshow</h2>
+
+    <div class="slideshow">
+        <img src="https://picsum.photos/id/1015/800/400"
+             alt="Mountain">
+
+        <img src="https://picsum.photos/id/1016/800/400"
+             alt="Nature">
+
+        <img src="https://picsum.photos/id/1018/800/400"
+             alt="Forest">
+    </div>
+</section>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cognifyz Web Developer Internship</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="landing-nav">
+        <h2>Cognifyz Technologies</h2>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#qualifications">Qualifications</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="landing-hero">
+
+        <h1>Web Developer Internship Opportunities at Cognifyz Technologies</h1>
+
+        <p>
+            Start your journey in web development.
+            Learn new technologies and gain practical experience
+            by working on real-world projects.
+        </p>
+
+        <a href="#contact" class="apply-btn">Apply Now</a>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="landing-section" id="about">
+
+        <h2>About Our Internship</h2>
+
+        <p>
+            Cognifyz Technologies offers an opportunity
+            for students to improve their web development skills.
+
+            The internship helps students understand website
+            development through practical tasks and projects.
+
+            Duration: As specified in the internship program.
+        </p>
+
+    </section>
+
+
+    <!-- BENEFITS SECTION -->
+    <section class="landing-section" id="benefits">
+
+        <h2>Internship Highlights</h2>
+
+        <div class="landing-cards">
+
+            <div class="landing-card">
+                <h3>Real-World Experience</h3>
+                <p>
+                    Work on practical web development projects
+                    and improve your coding skills.
+                </p>
+            </div>
+
+            <div class="landing-card">
+                <h3>Mentorship</h3>
+                <p>
+                    Learn development concepts and receive
+                    guidance during your learning journey.
+                </p>
+            </div>
+
+            <div class="landing-card">
+                <h3>Skill Development</h3>
+                <p>
+                    Improve your knowledge of HTML, CSS,
+                    JavaScript and responsive design.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUALIFICATIONS SECTION -->
+    <section class="landing-section" id="qualifications">
+
+        <h2>Required Skills & Qualifications</h2>
+
+        <ul>
+            <li>Basic knowledge of HTML and CSS.</li>
+            <li>Understanding of JavaScript fundamentals.</li>
+            <li>Interest in frontend web development.</li>
+            <li>Basic knowledge of responsive design.</li>
+            <li>Willingness to learn new technologies.</li>
+        </ul>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="landing-cta">
+
+        <h2>Ready to Start Your Journey?</h2>
+
+        <p>Take the next step towards becoming a web developer.</p>
+
+        <a href="#contact" class="apply-btn">Learn More</a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <h2>Contact Cognifyz Technologies</h2>
+
+        <p>For internship-related inquiries, contact the organization through its official website.</p>
+
+        <p>Website:
+            <a href="https://cognifyz.com/" target="_blank">
+                cognifyz.com
+            </a>
+        </p>
+
+        <p>© 2026 Cognifyz Technologies. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
+
+<!-- APPLICATION FORM -->
+
+<section class="landing-section" id="apply">
+
+    <h2>Apply for Web Developer Internship</h2>
+
+    <form class="application-form">
+
+        <input type="text"
+               placeholder="Enter Your Name"
+               required>
+
+        <input type="email"
+               placeholder="Enter Your Email"
+               required>
+
+        <input type="text"
+               placeholder="Enter Your College Name"
+               required>
+
+        <button type="submit" class="apply-btn">
+            Submit Application
+        </button>
+
+    </form>
+
+</section>
